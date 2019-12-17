@@ -47,3 +47,11 @@ Teleme7ry will delete the following telemetry-related tasks:
 > Telemetry of unusual input methods (IME)
 >
 > https://superuser.com/a/1209729
+
+### EOSNotify
+
+> Microsoft integrated a new version of the End of Service notifier executable in the December 2019 Monthly Rollup for Windows 7. EOSnotify.exe, which is located under "%windir%\system32\" is used to display the full screen popup on Windows 7 devices when support ends.
+>
+> The executable file is run via the scheduled tasks EOSNotify and EOSNotify2 which administrators find under Microsoft > Winodws > Setup in the operating system's Task Scheduler. The first task launches the full screen message when a user logs into the operating system, the second daily at 12 PM.
+>
+> https://www.ghacks.net/2019/12/12/how-to-disable-the-your-windows-7-pc-is-out-of-support-full-screen-popop/
